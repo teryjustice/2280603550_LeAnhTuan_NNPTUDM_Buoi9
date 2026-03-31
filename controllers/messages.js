@@ -1,4 +1,5 @@
 const Message = require('../schemas/messages');
+const User = require('../schemas/users');
 const mongoose = require('mongoose');
 
 // get"/userID" - ( lấy toàn toàn bộ message from: user hiện tại, to :userID và from: userID và to:user hiện tại )
